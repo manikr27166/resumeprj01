@@ -1,0 +1,5 @@
+.neyyala{
+    /* background: radial-gradient(yellow,red); */
+    /* background: linear-gradient(23deg,yellow,red); */
+    background: linear-gradient(to left,yellow,red);
+}

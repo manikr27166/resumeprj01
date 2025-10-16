@@ -1,0 +1,13 @@
+.flag{
+width: 100vw;
+height: 33.3vh;
+}
+.one{
+background-color: orange;
+}
+.two{
+background-color: white;
+}
+.three{
+background-color: green;
+}
